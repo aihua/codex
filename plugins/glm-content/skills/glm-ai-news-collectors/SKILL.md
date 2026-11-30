@@ -10,9 +10,7 @@ metadata:
 - 插件安装根目录：`~/.codex/plugins/glm-content/`；本技能目录：
   `~/.codex/plugins/glm-content/skills/glm-ai-news-collectors/`。
   下文 `references/sources.md` 为本技能目录内文件。
-- **z-ai-web-dev-sdk 等效替换审计结论**：源 skill 对厂商 web-dev SDK 标识逐字
-  审计**命中零**。需要等效替换的是**搜索/抓取宿主能力**（本插件自身零网络
-  出口，一律经 glm-web 插件技能执行）：
+- 本插件自身零网络出口，**搜索/抓取宿主能力**一律经 glm-web 插件技能执行）：
 
 | 源 skill 宿主能力 | 本插件本地等效 | 说明 |
 |---|---|---|

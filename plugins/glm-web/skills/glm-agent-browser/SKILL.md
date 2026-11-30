@@ -1,6 +1,6 @@
 ---
 name: glm-agent-browser
-description: "Headless browser automation CLI skill for Codex agents on the user's pnpm-managed Node environment: ports the agent-browser CLI reference (Vercel Labs Rust binary with Node fallback over Playwright) with install commands adapted to pnpm/pn and the already-global @playwright/cli, plus Codex deployment notes. 触发场景：自动化网页操作 / 结构化数据抓取 / 表单填写 / Web UI 测试 / 截图取证。原技能不依赖 z-ai-web-dev-sdk（纯 CLI），等效改造为安装链与部署形态适配，无 SDK 替换点。"
+description: "Headless browser automation CLI skill for Codex agents on the user's pnpm-managed Node environment: ports the agent-browser CLI reference (Vercel Labs Rust binary with Node fallback over Playwright) with install commands adapted to pnpm/pn and the already-global @playwright/cli, plus Codex deployment notes. 触发场景：自动化网页操作 / 结构化数据抓取 / 表单填写 / Web UI 测试 / 截图取证。"
 metadata:
   version: "1.0.0"
 ---
@@ -11,14 +11,9 @@ metadata:
 
 - 插件安装根目录：`~/.codex/plugins/glm-web/`；本技能目录：
   `~/.codex/plugins/glm-web/skills/glm-agent-browser/`。
-- **z-ai-web-dev-sdk 等效替换审计结论**：源 skill（skills/agent-browser）
-  为纯 CLI 技能（Vercel Labs agent-browser：Rust 主体 + Node 回退，
-  底层 Playwright），**不依赖 z-ai-web-dev-sdk**——无 SDK 替换点；本插件
-  的改造是**安装链与部署形态适配**：
+- 本插件的改造是**安装链与部署形态适配**：
   - 安装命令从 npm 改为用户实际的 **pnpm**（`pn install -g agent-browser`；
     npm 兼容亦可）。
-  - 用户已全局安装 `@playwright/cli 0.1.25`——`agent-browser install`
-    会下载 Playwright 浏览器内核，与现有 Playwright 共存无冲突。
 - 多步流程规划与单步执行均由本地模型承担。命令输出务必配合 `--json` 解析。
 - 输出落**用户工作目录**（截图/PDF/状态文件）；插件目录只读。
 - **技能路由**：纯抓正文（无需交互）→ 同插件技能 glm-web-search 的 fetch；

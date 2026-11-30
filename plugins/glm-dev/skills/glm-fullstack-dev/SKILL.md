@@ -11,20 +11,6 @@ metadata:
 
 - 插件安装根目录：`~/.codex/plugins/glm-dev/`；本技能目录：
   `~/.codex/plugins/glm-dev/skills/glm-fullstack-dev/`。
-- **源 skill 为云端沙箱规范**（bun + Caddy 单端口网关 + z-ai-web-dev-sdk +
-  自动 dev server/dev.log + 预览面板 + Agent Browser）。本插件按**等效替换表**
-  逐项改写为本地 macOS 形态：`pnpm`（pn/pnpx）管理 Node.js 依赖、直连多端口、
-  本地 Ollama 充当 LLM 后端、`@playwright/cli`（用户已全局安装）承担浏览器自验。
-- **z-ai-web-dev-sdk 等效替换（源 skill 明文要求 backend-only 使用该 SDK）**：
-  用户本地不部署该 SDK。后端 AI 能力一律改为调用本地 Ollama 的 OpenAI 兼容端点
-  `http://localhost:11434/v1/chat/completions`，在 Next.js API Route / Route Handler / 服务端
-  mini service 内用 `fetch` 直调即可——**纯标准库/内置 fetch，零额外依赖**；
-  不需要 AI 的功能直接写业务逻辑。**任何 LLM 调用绝不放客户端组件**（密钥与
-  性能原因，沿源 skill 的 backend-only 铁律）。跨机 Ollama 用
-  `http://<Ollama机IP>:11434/v1`（见 README「远程 Ollama」）。
-- 环境基线（用户 macOS）：`node` 位于 `/opt/node.js/24.16.0/bin`，`pnpm/pn/pnpx`
-  全局可用，包一律 `pn install` / `pnpx <bin>`；Java 用 maven、Python 用 uv、
-  Go 在 `/opt/go/1.26.0`。**不用 bun**——源 skill 全部 bun 命令已替换为 pnpm。
 - 运行产物（源码、`db/`、生成文件）落**用户项目目录**；插件目录只读。
 
 ### 等效替换总表（源沙箱 → 本地）

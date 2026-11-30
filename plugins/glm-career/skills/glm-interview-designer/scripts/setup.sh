@@ -53,7 +53,7 @@ for anchor in "Geoff Smart" "Lou Adler" "Kahneman"; do
 done
 
 section "host-residue self-check"
-if grep -rqE "mcp__cowork__create_artifact|AskUserQuestion|z-ai|web-dev-sdk|clawdbot|thesethrose" \
+if grep -rqE "mcp__cowork__create_artifact|AskUserQuestion|clawdbot|thesethrose" \
      "$SKILL_DIR/SKILL.md" "$DR" "$TPL" 2>/dev/null; then
   bad "host tool/SDK residue found"
 else

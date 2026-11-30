@@ -11,11 +11,7 @@ metadata:
 
 - 插件安装根目录：`~/.codex/plugins/glm-market/`；本技能目录：
   `~/.codex/plugins/glm-market/skills/glm-content-strategy/`。
-- **z-ai-web-dev-sdk 等效替换审计结论**：源 skill 为单体 playbook（1 份
-  SKILL.md），对厂商 web-dev SDK 标识与常见 LLM SDK import 形态逐字审计
-  **命中零**——纯策略指引，**无需函数级替换**。
-- **零依赖**：无脚本、无网络出口、无 API key；产物（内容日历/支柱清单/
-  复用矩阵）落**用户工作目录**（建议 `output/`），插件目录只读。
+- 产物（内容日历/支柱清单/ 复用矩阵）落**用户工作目录**（建议 `output/`），插件目录只读。
 - **跨插件技能路由（若已安装）**：写作执行 → glm-content 插件中的 glm-blog-writer 技能（按风格档案起草）；
   社媒卡片等视觉资产 → glm-design 插件中的 glm-design 技能；关键词/竞品检索 → glm-web 插件中的 glm-web-search 技能；
   效果复盘数据整理 → 用户自己的分析流程（本插件只给口径）。

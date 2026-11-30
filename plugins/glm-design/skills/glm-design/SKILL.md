@@ -11,9 +11,6 @@ metadata:
   `~/.codex/plugins/glm-design/skills/glm-design/`。下文 `design-system-reference.md`、
   `horizontal-craft/`、`design-templates/`、`design-systems/` 均指本技能目录内
   文件（相对布局与源一致）。
-- **z-ai-web-dev-sdk 等效替换审计结论**：全语料（418 个 Markdown 指引文件）对
-  厂商 web-dev SDK 标识与常见 LLM SDK import 形态逐字审计**命中零**——纯指引
-  语料，**无需函数级替换**。
 - **资产瘦身（体积原因，指引完整性不受影响）**：源包 54M/561 文件中，HTML 演示层
   （各模板 `pattern.html`/`template.html`/`reference.html` 等，42M）与图片资产
   （webp/jpg/png，6.2M）不随包；**全部 418 个 Markdown 指引 + 结构性资产**

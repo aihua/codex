@@ -12,10 +12,6 @@ metadata:
 - 插件安装根目录：`~/.codex/plugins/glm-finance/`；本技能目录：
   `~/.codex/plugins/glm-finance/skills/glm-finance/`。下文 `scripts/` 指
   `scripts/finance_cli.py`，`references/` 指 `references/finance-api-local.md`。
-- **z-ai-web-dev-sdk / 网关等效替换审计结论**：源 skill 的 Finance API 经
-  web-dev-ai-gateway 统一代理（网关注入 x-rapidapi-key，`X-Z-AI-From: Z` 头，
-  `{GATEWAY_URL}{API_PREFIX}` 路径）——用户本地不部署该网关。等效替换为
-  **免 key 公共端点 CLI**：
 
 | 源网关调用 | 本地等效 | 说明 |
 |---|---|---|

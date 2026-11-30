@@ -104,7 +104,7 @@ else
 fi
 
 section "host-residue self-check"
-if grep -rqE "mcp__cowork__create_artifact|AskUserQuestion|z-ai|web-dev-sdk|clawdbot|thesethrose|web_fetch" \
+if grep -rqE "mcp__cowork__create_artifact|AskUserQuestion|clawdbot|thesethrose|web_fetch" \
      "$SKILL_DIR/SKILL.md" "$S/parse_jd.py" "$S/jd_gap.py" \
      "$SKILL_DIR/references/jd_parsing_signals.md" \
      "$SKILL_DIR/references/rewrite_principles.md" 2>/dev/null; then

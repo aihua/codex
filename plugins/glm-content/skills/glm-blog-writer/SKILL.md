@@ -13,9 +13,6 @@ metadata:
   `~/.codex/plugins/glm-content/skills/glm-blog-writer/`。
   下文 `references/style-guide.md`、`references/blog-examples/`、`scripts/` 均指
   本技能目录内路径。
-- **z-ai-web-dev-sdk 等效替换审计结论**：源 skill 对厂商 web-dev SDK 标识逐字
-  审计**命中零**（纯工作流 + 纯标准库脚本）——无需函数级替换。真正需要等效
-  替换的是**宿主 Notion 发布集成**，见下表。
 - **Notion 宿主集成等效替换表**：
 
 | 源 skill 调用 | 本插件本地等效 | 说明 |

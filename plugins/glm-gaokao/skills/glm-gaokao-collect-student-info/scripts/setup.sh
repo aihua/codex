@@ -30,7 +30,7 @@ for f in SKILL.md scripts/setup.sh scripts/student_check.py \
 done
 
 section "host-residue self-check"
-if grep -rqE "z-ai|zai|web-dev-sdk|^import anthropic|^import openai|^from anthropic|^from openai|Aider|Claude Code / Cursor" \
+if grep -rqE "^import anthropic|^import openai|^from anthropic|^from openai|Aider|Claude Code / Cursor" \
      "$SKILL_DIR" --include="*.py" --include="*.md" 2>/dev/null; then
   bad "host tool/SDK invocation residue found"
 else

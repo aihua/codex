@@ -11,9 +11,7 @@ metadata:
 
 - 插件安装根目录：`~/.codex/plugins/glm-web/`；本技能目录：
   `~/.codex/plugins/glm-web/skills/glm-contentanalysis/`。
-- **z-ai-web-dev-sdk 等效替换审计结论**：源 skill（路由器 + ExtractWisdom 子技能
-  + Extract 工作流）对厂商 web-dev SDK 标识逐字审计**命中零**。需要等效替换的
-  是三处**宿主工具假设**（见 ExtractWisdom/SKILL.md 部署节总表）：
+- 路由器 + ExtractWisdom 子技能 + Extract 工作流**宿主工具假设**（见 ExtractWisdom/SKILL.md 部署节总表）：
   `~/.claude/PAI/USER/…` 客户化路径 → `~/.codex/glm-contentanalysis/`；
   `fabric -y`（YouTube 字幕）→ `yt-dlp --write-auto-sub`；WebFetch →
   glm-web-reader 同插件技能 / curl。
